@@ -166,6 +166,7 @@
 - [Jenkins](https://www.jenkins.io/) : an open-source automation server which enables developers around the world to reliably build, test, and deploy their software.
 - [Github Actions](https://github.com/features/actions) : Automate, customize, and execute your software development workflows right in your repository.
 - [Act](https://github.com/nektos/act) : a tool to run your GitHub Actions locally 🚀.
+- [Zipline](https://zipline.fast) : a hosted runner service that runs your GitHub Actions jobs on Linux machines, from 2 to 64 vCPU.
 - [Portainer](https://github.com/portainer/portainer) : a container management software for Docker, Podman and Kubernetes.
 - [Docker](https://www.docker.com/) : a platform designed to help developers build, share, and run container applications 🐳.
 - [Kubernetes (k8s)](https://github.com/kubernetes/kubernetes) : an open-source container orchestration system for automating software deployment, scaling, and management.
